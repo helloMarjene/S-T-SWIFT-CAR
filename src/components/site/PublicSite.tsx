@@ -101,6 +101,15 @@ function OrbitCar() {
   );
 }
 
+function WhatsAppMark() {
+  return (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+      <path d="M20.1 3.9A11.4 11.4 0 0 0 2.2 17.6L1.3 22l4.5-1.2a11.3 11.3 0 0 0 5.4 1.4h.1A11.4 11.4 0 0 0 20.1 3.9Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+      <path d="M8.2 7.5c-.3-.6-.6-.6-.9-.6h-.7c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.7c.2.3 2.5 4 6.1 5.4 3 .1 3.6.1 4.3-.1.7-.2 2.3-1 2.6-1.9.3-.9.3-1.7.2-1.9-.1-.2-.3-.3-.7-.5l-2.4-1.1c-.3-.1-.6-.2-.8.2-.3.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.2 0-.5 0-.7L8.2 7.5Z" fill="currentColor" />
+    </svg>
+  );
+}
+
 function AmbientWater() {
   return (
     <div className="ambient-water" aria-hidden="true">
@@ -253,7 +262,7 @@ export default function PublicSite() {
         </section>
       </main>
       <footer className="site-footer"><div className="page-width footer-main"><BrandMark inverse /><p>YOUR CAR, OUR PRIORITY.<br /><span>CLEAN CARS | FRESH LOOKS | HAPPY DRIVERS</span></p><div className="footer-contact"><a href="tel:+256788786932">0788 786932</a><a href="mailto:soltontechnicalservices@gmail.com">Email T&amp;S Swift</a></div><a className="footer-top" href="#home">BACK TO TOP <span>↑</span></a></div><div className="page-width footer-bottom"><span>© {new Date().getFullYear()} T&amp;S Swift Car Wash Services</span><span>MADE WITH CARE · M.A.R.J.E.N.E SOFTWARE DEVELOPMENT</span><Link href="/staff/login">STAFF ACCESS <ArrowUpRight size={12} /></Link></div></footer>
-      <a className="floating-whatsapp" href="https://wa.me/256788786932" target="_blank" rel="noreferrer" aria-label="Contact T&S Swift on WhatsApp"><MessageCircle size={22} /><span>Chat with us</span></a>
+      <a className="floating-whatsapp" href="https://wa.me/256788786932" target="_blank" rel="noreferrer" aria-label="Contact T&S Swift on WhatsApp"><WhatsAppMark /><span>Chat with us</span></a>
       <a className="mobile-call" href="tel:+256788786932"><Phone size={17} /> Call T&amp;S Swift</a>
     </>
   );
