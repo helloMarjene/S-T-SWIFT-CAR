@@ -1,0 +1,57 @@
+[
+  {
+    "route": "/staff",
+    "firstLoadUncompressedJsBytes": 749148,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\29w-t53ay4r-3.js",
+      ".next\\static\\chunks\\32htfeaye59fm.js",
+      ".next\\static\\chunks\\0i8vqvkl00v_m.js",
+      ".next\\static\\chunks\\3lgb72bclqyop.js",
+      ".next\\static\\chunks\\1pcw6gskne7pf.js",
+      ".next\\static\\chunks\\1wnov70f88xjy.js",
+      ".next\\static\\chunks\\092r-mewpaf3q.js",
+      ".next\\static\\chunks\\0c1ad7rcpjghx.js",
+      ".next\\static\\chunks\\turbopack-2u1d16houkiyo.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 652497,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\29w-t53ay4r-3.js",
+      ".next\\static\\chunks\\3n4uf4y3qeqxy.js",
+      ".next\\static\\chunks\\0i8vqvkl00v_m.js",
+      ".next\\static\\chunks\\1pcw6gskne7pf.js",
+      ".next\\static\\chunks\\1wnov70f88xjy.js",
+      ".next\\static\\chunks\\092r-mewpaf3q.js",
+      ".next\\static\\chunks\\0c1ad7rcpjghx.js",
+      ".next\\static\\chunks\\turbopack-2u1d16houkiyo.js"
+    ]
+  },
+  {
+    "route": "/staff/login",
+    "firstLoadUncompressedJsBytes": 641514,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\29w-t53ay4r-3.js",
+      ".next\\static\\chunks\\3pwns46kqwija.js",
+      ".next\\static\\chunks\\0i8vqvkl00v_m.js",
+      ".next\\static\\chunks\\1pcw6gskne7pf.js",
+      ".next\\static\\chunks\\1wnov70f88xjy.js",
+      ".next\\static\\chunks\\092r-mewpaf3q.js",
+      ".next\\static\\chunks\\0c1ad7rcpjghx.js",
+      ".next\\static\\chunks\\turbopack-2u1d16houkiyo.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 458029,
+    "firstLoadChunkPaths": [
+      ".next\\static\\chunks\\29w-t53ay4r-3.js",
+      ".next\\static\\chunks\\1pcw6gskne7pf.js",
+      ".next\\static\\chunks\\1wnov70f88xjy.js",
+      ".next\\static\\chunks\\092r-mewpaf3q.js",
+      ".next\\static\\chunks\\0c1ad7rcpjghx.js",
+      ".next\\static\\chunks\\turbopack-2u1d16houkiyo.js"
+    ]
+  }
+]
